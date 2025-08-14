@@ -1,0 +1,19 @@
+
+body{
+    background-color: bisque;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+ .meu_nome {
+    color:black;
+ }
+
+.coisas_que_sei_fazer{
+    color:blue;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.resumo_curriculo{
+    color: pink;
+}
